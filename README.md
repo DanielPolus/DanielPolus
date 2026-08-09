@@ -1,6 +1,6 @@
 # Hi, I'm Daniel Poliuskevych 👋
 
-Junior Python Developer based in Bucharest, focused on **ML, data workflows, and backend APIs**.
+Python Developer based in Bucharest, focused on **ML, data workflows, and backend APIs**.
 
 I build Python/FastAPI services around data ingestion, validation, forecasting, prediction workflows, reporting endpoints, and practical ML-powered features.
 
