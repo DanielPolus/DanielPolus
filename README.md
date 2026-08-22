@@ -45,9 +45,9 @@ Bachelor’s thesis project focused on ML-based crop sowing recommendations usin
 
 I am open to junior roles in:
 
-- Junior Python Developer
-- Junior Backend Developer
-- Junior ML Engineer
+- Python Developer
+- Backend Developer
+- ML Engineer
 - Data/ML Developer
 - AI/API-focused Developer roles
 
